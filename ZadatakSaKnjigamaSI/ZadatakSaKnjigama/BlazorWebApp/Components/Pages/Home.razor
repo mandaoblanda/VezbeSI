@@ -1,0 +1,160 @@
+﻿@page "/"
+@rendermode InteractiveServer
+@using Entiteti
+@using BusinessLayer.Abstract
+@inject IBookService BookService
+
+<h1>Biblioteka</h1>
+
+@if (!string.IsNullOrWhiteSpace(_msg))
+{
+    <div class="alert alert-success">@_msg</div>
+}
+@if (!string.IsNullOrWhiteSpace(_err))
+{
+    <div class="alert alert-danger">@_err</div>
+}
+
+<hr />
+
+<h3>Unos knjige</h3>
+
+<EditForm Model="book" OnSubmit="SaveBook" FormName="bookForm">
+    <div class="mb-2">
+        <label>Naslov</label>
+        <input class="form-control"
+               name="title"
+               @bind="book.Title" />
+    </div>
+
+    <div class="mb-2">
+        <label>Opis</label>
+        <input class="form-control"
+               name="description"
+               @bind="book.Description" />
+    </div>
+
+    <div class="mb-2">
+        <label>Broj strana</label>
+        <input type="number"
+               class="form-control"
+               name="numberOfPages"
+               @bind="book.NumberOfPages" />
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-2">
+        Sačuvaj
+    </button>
+</EditForm>
+
+<hr />
+
+<h3>Knjige sa više od 50 strana</h3>
+
+@if (books.Count == 0)
+{
+    <p>Nema knjiga.</p>
+}
+else
+{
+    <table class="table table-bordered">
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Naslov</th>
+                <th>Opis</th>
+                <th>Broj strana</th>
+                <th>Akcije</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var b in books)
+            {
+                <tr>
+                    <td>@b.Id</td>
+                    <td>@b.Title</td>
+                    <td>@b.Description</td>
+                    <td>@b.NumberOfPages</td>
+                    <td>
+                        <button class="btn btn-danger btn-sm"
+                                @onclick="() => DeleteBook(b.Id)">
+                            Obriši
+                        </button>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private Book book = new Book();
+    private List<Book> books = new List<Book>();
+
+    private string _msg = "";
+    private string _err = "";
+
+    protected override void OnInitialized()
+    {
+        LoadBooks();
+    }
+
+    // =========================
+    // DODAVANJE KNJIGE
+    // =========================
+    private void SaveBook()
+    {
+        _msg = "";
+        _err = "";
+
+        try
+        {
+            if (string.IsNullOrWhiteSpace(book.Title) ||
+                string.IsNullOrWhiteSpace(book.Description) ||
+                book.NumberOfPages <= 0)
+            {
+                _err = "Sva polja su obavezna.";
+                return;
+            }
+
+            BookService.AddBook(book);
+
+            _msg = "Knjiga je uspešno sačuvana.";
+            book = new Book();
+            LoadBooks();
+        }
+        catch (Exception ex)
+        {
+            _err = ex.Message;
+        }
+    }
+
+    // =========================
+    // BRISANJE KNJIGE
+    // =========================
+    private void DeleteBook(int bookId)
+    {
+        _msg = "";
+        _err = "";
+
+        try
+        {
+            BookService.DeleteBook(bookId);
+
+            _msg = "Knjiga je obrisana.";
+            LoadBooks();
+        }
+        catch (Exception ex)
+        {
+            _err = ex.Message;
+        }
+    }
+
+    // =========================
+    // UCITAVANJE LISTE
+    // =========================
+    private void LoadBooks()
+    {
+        books = BookService.GetAllBooksWidthPagesOver50();
+    }
+}

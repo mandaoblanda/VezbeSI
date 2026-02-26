@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="BlazorWebApp/BlazorWebApp.csproj" />
+  <Project Path="BusinessLayer/BusinessLayer.csproj" />
+  <Project Path="Core/Core.csproj" />
+  <Project Path="DataLayer/DataLayer.csproj" />
+  <Project Path="Entiteti/Entiteti.csproj" />
+</Solution>

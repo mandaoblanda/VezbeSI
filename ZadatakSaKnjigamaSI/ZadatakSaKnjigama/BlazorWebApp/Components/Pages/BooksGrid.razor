@@ -1,0 +1,32 @@
+﻿@page "/books-grid"
+@rendermode InteractiveServer
+@using Entiteti
+@using BusinessLayer.Abstract
+@inject IBookService BookService
+
+<h1>Knjige (kartice)</h1>
+
+<div class="container d-grid gap-3"
+     style="grid-template-columns: 1fr 1fr 1fr 1fr;">
+    @foreach (var item in Books)
+    {
+        <div class="card" style="width: 18rem;">
+            <div class="card-body">
+                <h5 class="card-title">@item.Title</h5>
+                <p class="card-text">@item.Description</p>
+                <p class="card-text">
+                    <strong>Broj strana:</strong> @item.NumberOfPages
+                </p>
+            </div>
+        </div>
+    }
+</div>
+
+@code {
+    private List<Book> Books = new();
+
+    protected override void OnInitialized()
+    {
+        Books = BookService.GetAllBooksWidthPagesOver50();
+    }
+}

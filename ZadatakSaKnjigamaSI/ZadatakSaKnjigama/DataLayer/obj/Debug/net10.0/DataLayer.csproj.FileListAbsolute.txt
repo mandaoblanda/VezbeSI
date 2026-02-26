@@ -1,0 +1,17 @@
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\DataLayer.csproj.AssemblyReference.cache
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\DataLayer.GeneratedMSBuildEditorConfig.editorconfig
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\DataLayer.AssemblyInfoInputs.cache
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\DataLayer.AssemblyInfo.cs
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\DataLayer.csproj.CoreCompileInputs.cache
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\bin\Debug\net10.0\DataLayer.deps.json
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\bin\Debug\net10.0\DataLayer.dll
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\bin\Debug\net10.0\DataLayer.pdb
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\bin\Debug\net10.0\Core.dll
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\bin\Debug\net10.0\Entiteti.dll
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\bin\Debug\net10.0\Core.pdb
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\bin\Debug\net10.0\Entiteti.pdb
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\DataLayer.csproj.Up2Date
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\DataLayer.dll
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\refint\DataLayer.dll
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\DataLayer.pdb
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\DataLayer\obj\Debug\net10.0\ref\DataLayer.dll

@@ -1,0 +1,11 @@
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\bin\Debug\net10.0\Entiteti.deps.json
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\bin\Debug\net10.0\Entiteti.dll
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\bin\Debug\net10.0\Entiteti.pdb
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\obj\Debug\net10.0\Entiteti.GeneratedMSBuildEditorConfig.editorconfig
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\obj\Debug\net10.0\Entiteti.AssemblyInfoInputs.cache
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\obj\Debug\net10.0\Entiteti.AssemblyInfo.cs
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\obj\Debug\net10.0\Entiteti.csproj.CoreCompileInputs.cache
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\obj\Debug\net10.0\Entiteti.dll
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\obj\Debug\net10.0\refint\Entiteti.dll
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\obj\Debug\net10.0\Entiteti.pdb
+D:\ZadatakSaKnjigamaSI\ZadatakSaKnjigama\Entiteti\obj\Debug\net10.0\ref\Entiteti.dll
